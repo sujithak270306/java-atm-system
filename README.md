@@ -14,8 +14,8 @@ A console-based ATM simulation built in Java.
 
 ## How to Run
 
-    javac Main.java
-    java Main
+    javac ATMSystem.java
+    java ATMSystem
 
 - Default PIN: 1234
 - Starting balance: 10000
